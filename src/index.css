@@ -1,0 +1,98 @@
+:root {
+  font-family:
+    'Space Grotesk',
+    'Segoe UI',
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #4a4036;
+  background:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.24), transparent 28%),
+    radial-gradient(circle at right 15%, rgba(249, 115, 22, 0.18), transparent 24%),
+    linear-gradient(180deg, #fffaf2 0%, #fff2df 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --heading-color: #201714;
+  --muted-text: #7b6d61;
+  --accent-strong: #c2410c;
+  --panel-bg: rgba(255, 250, 242, 0.8);
+  --panel-border: rgba(146, 64, 14, 0.12);
+  --panel-shadow: 0 24px 70px rgba(148, 68, 16, 0.1);
+  --card-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 247, 237, 0.84));
+  --input-bg: rgba(255, 255, 255, 0.84);
+  --input-border: rgba(120, 53, 15, 0.14);
+  --focus-ring: rgba(249, 115, 22, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family:
+    'Space Grotesk',
+    'Segoe UI',
+    sans-serif;
+}
+
+button,
+input,
+textarea {
+  font-size: 1rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  width: min(1240px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--heading-color);
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: -0.04em;
+}
+
+p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  #root {
+    width: min(100% - 20px, 1240px);
+    padding-top: 20px;
+    padding-bottom: 32px;
+  }
+}
